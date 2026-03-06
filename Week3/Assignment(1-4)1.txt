@@ -1,0 +1,15 @@
+/* Any Element With Class Title */
+.title {
+}
+
+/* Any Element With Id  */
+#nav {
+}
+
+/* Any Html element */
+div {
+}
+
+/* Any Html element */
+h2 {
+}

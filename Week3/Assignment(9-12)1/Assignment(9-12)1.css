@@ -1,0 +1,23 @@
+div {
+    background-color:rgb(213, 211, 211);
+    padding: 20px;
+    margin: 20px;
+    display: inline-block;
+}
+
+.shape-1 {
+    border: 5px solid red;
+    outline: 5px solid black;
+}
+
+.shape-2 {
+    border: 5px solid;
+    border-color: blue green;
+    outline: 5px solid black;
+}
+
+.shape-3 {
+    border: 5px dashed;
+    border-color: red green blue yellow;
+    outline: 5px solid black;
+}

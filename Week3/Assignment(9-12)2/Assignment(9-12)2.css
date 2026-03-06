@@ -1,0 +1,20 @@
+div {
+    background-color: #f0eeee;
+    padding: 20px;
+    margin: 20px;
+    width: 400px;
+}
+
+.element.element-1 {
+    border-left: 5px solid rgb(214, 81, 163);
+    outline: 5px solid #f0eeee;
+}
+
+.element.element-2 {
+    visibility: hidden;
+}
+
+.element.element-3 {
+    border-left: 5px solid rgb(36, 160, 142);
+    outline: 5px solid #f0eeee;
+}
